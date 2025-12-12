@@ -1,0 +1,167 @@
+{
+  "courts": [
+    {
+      "id": "court-1",
+      "name": "Indoor Court 1",
+      "type": "indoor",
+      "price": 10,
+      "enabled": true
+    },
+    {
+      "id": "court-2",
+      "name": "Indoor Court 2",
+      "type": "indoor",
+      "price": 10,
+      "enabled": true
+    },
+    {
+      "id": "court-3",
+      "name": "Outdoor Court 1",
+      "type": "outdoor",
+      "price": 8,
+      "enabled": true
+    },
+    {
+      "id": "court-4",
+      "name": "Outdoor Court 2",
+      "type": "outdoor",
+      "price": 8,
+      "enabled": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "racket",
+      "name": "Racket",
+      "unitPrice": 5,
+      "stock": 10
+    },
+    {
+      "id": "shoes",
+      "name": "Shoes",
+      "unitPrice": 7,
+      "stock": 6
+    }
+  ],
+  "coaches": [
+    {
+      "id": "coach-1",
+      "name": "Coach John",
+      "fee": 20,
+      "available": true
+    },
+    {
+      "id": "coach-2",
+      "name": "Coach Priya",
+      "fee": 18,
+      "available": true
+    },
+    {
+      "id": "coach-3",
+      "name": "Coach Arun",
+      "fee": 22,
+      "available": true
+    }
+  ],
+  "pricingRules": [
+    {
+      "id": "rule-peak",
+      "name": "Peak Hours (18-21)",
+      "type": "multiplier",
+      "hourStart": 18,
+      "hourEnd": 21,
+      "multiplier": 1.5,
+      "enabled": true
+    },
+    {
+      "id": "rule-weekend",
+      "name": "Weekend Surcharge",
+      "type": "surcharge",
+      "days": [
+        0,
+        6
+      ],
+      "surcharge": 2,
+      "enabled": true
+    },
+    {
+      "id": "rule-indoor",
+      "name": "Indoor Premium",
+      "type": "surcharge",
+      "courtType": "indoor",
+      "surcharge": 2,
+      "enabled": true
+    }
+  ],
+  "bookings": [
+    {
+      "id": "_pSFulfPqPYoI28aleFZg",
+      "user": {
+        "name": "Guest"
+      },
+      "courtId": "court-2",
+      "start": "2025-12-11T05:30:00.000Z",
+      "end": "2025-12-11T06:30:00.000Z",
+      "coachId": "coach-2",
+      "equipment": {},
+      "status": "confirmed",
+      "pricingBreakdown": {
+        "basePrice": 10,
+        "modifiers": [
+          {
+            "name": "Indoor Premium",
+            "type": "surcharge",
+            "amount": 2
+          }
+        ],
+        "equipmentFee": 0,
+        "coachFee": 18,
+        "total": 30
+      }
+    },
+    {
+      "id": "401Xz9yqD6dHMRb8TWe_2",
+      "user": {
+        "name": "Guest"
+      },
+      "courtId": "court-3",
+      "start": "2025-12-11T02:30:00.000Z",
+      "end": "2025-12-11T03:30:00.000Z",
+      "coachId": "coach-2",
+      "equipment": {
+        "racket": 2,
+        "shoes": 2
+      },
+      "status": "confirmed",
+      "pricingBreakdown": {
+        "basePrice": 8,
+        "modifiers": [],
+        "equipmentFee": 24,
+        "coachFee": 18,
+        "total": 50
+      }
+    },
+    {
+      "id": "IZrM_My1d7tLkADm_PIkY",
+      "user": {
+        "name": "Guest"
+      },
+      "courtId": "court-3",
+      "start": "2026-01-14T03:30:00.000Z",
+      "end": "2026-01-14T04:30:00.000Z",
+      "coachId": "coach-2",
+      "equipment": {
+        "racket": 2,
+        "shoes": 2
+      },
+      "status": "confirmed",
+      "pricingBreakdown": {
+        "basePrice": 8,
+        "modifiers": [],
+        "equipmentFee": 24,
+        "coachFee": 18,
+        "total": 50
+      }
+    }
+  ]
+}

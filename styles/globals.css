@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styling for nicer demo */
+body { @apply bg-slate-50 text-slate-800; }
+.container { @apply mx-auto max-w-5xl p-6; }
+.header { @apply flex items-center justify-between py-4; }
+.card { @apply bg-white rounded-2xl shadow p-4; }
+.btn { @apply inline-block px-4 py-2 rounded-lg font-semibold; }
+.btn-primary { @apply bg-indigo-600 text-white; }
+.small { @apply text-sm text-slate-500; }
